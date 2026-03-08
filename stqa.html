@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PinkBliss Store</title>
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#fff0f6;
+}
+
+/* NAVBAR */
+
+.navbar{
+background:#ff69b4;
+padding:15px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:white;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+}
+
+.nav-links a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-size:18px;
+}
+
+/* SEARCH */
+
+.search-bar{
+text-align:center;
+padding:20px;
+}
+
+.search-bar input{
+width:50%;
+padding:10px;
+border-radius:20px;
+border:1px solid #ff69b4;
+}
+
+/* HERO */
+
+.hero{
+background:linear-gradient(to right,#ffb6c1,#ff69b4);
+height:300px;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+color:white;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+.hero button{
+padding:12px 30px;
+background:white;
+border:none;
+color:#ff69b4;
+font-size:18px;
+border-radius:20px;
+cursor:pointer;
+}
+
+/* CATEGORIES */
+
+.categories{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.category{
+background:#ffc0cb;
+padding:20px;
+border-radius:15px;
+width:150px;
+text-align:center;
+}
+
+/* PRODUCTS */
+
+.products{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:20px;
+padding:40px;
+}
+
+.product{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 5px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.product img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:10px;
+}
+
+.product button{
+background:#ff69b4;
+color:white;
+border:none;
+padding:10px;
+border-radius:10px;
+margin-top:10px;
+cursor:pointer;
+}
+
+/* CHECKOUT FORM */
+
+.checkout{
+background:#ffe4ec;
+padding:40px;
+}
+
+.checkout input{
+display:block;
+margin:10px;
+padding:10px;
+width:300px;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+background:#ff69b4;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+.newsletter input{
+padding:10px;
+width:250px;
+}
+
+/* FOOTER */
+
+footer{
+background:#ff1493;
+color:white;
+text-align:center;
+padding:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+<div class="logo">PinkBliss</div>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Shop</a>
+<a href="#">Cart</a>
+<a href="#">Contact</a>
+</div>
+</div>
+
+<div class="search-bar">
+<input type="text" placeholder="Search cute products">
+</div>
+
+<div class="hero">
+<h1>Welcome to PinkBliss</h1>
+<p>Your cutest online shopping store</p>
+<button>Shop Now</button>
+</div>
+
+<div class="categories">
+
+<div class="category">
+<h3>Makeup</h3>
+</div>
+
+<div class="category">
+<h3>Clothes</h3>
+</div>
+
+<div class="category">
+<h3>Bags</h3>
+</div>
+
+<div class="category">
+<h3>Accessories</h3>
+</div>
+
+</div>
+
+<section class="products">
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Pink Handbag</h3>
+<p>$25</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Rose Lipstick</h3>
+<p>$12</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Pink Sneakers</h3>
+<p>$40</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Cute Hoodie</h3>
+<p>$35</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Pink Glasses</h3>
+<p>$15</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Rose Perfume</h3>
+<p>$30</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Pink Watch</h3>
+<p>$50</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product">
+<img src="https://picsum.photos/200">
+<h3>Beauty Kit</h3>
+<p>$45</p>
+<button>Add to Cart</button>
+</div>
+
+</section>
+
+<section class="checkout">
+
+<h2>Checkout</h2>
+
+<form>
+
+<input type="text" placeholder="Full Name">
+
+<input type="email" placeholder="Email">
+
+<input type="text" placeholder="Phone Number">
+
+<input type="text" placeholder="Address">
+
+<input type="number" placeholder="Card Number">
+
+<input type="date">
+
+<button>Place Order</button>
+
+</form>
+
+</section>
+
+<div class="newsletter">
+
+<h2>Subscribe for Cute Deals</h2>
+
+<input type="text" placeholder="Enter Email">
+
+<button>Subscribe</button>
+
+</div>
+
+<footer>
+
+<p>© 2026 PinkBliss Store</p>
+
+<p>Follow us on Instagram | TikTok | Facebook</p>
+
+</footer>
+
+</body>
+</html>
